@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>12 CSS Loader Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>12 CSS Loader Animation</h1>
+    <section class="gallery">
+      <nav class="loader-tabs" id="loaderTabs" aria-label="Choose a loader">
+        <button class="tab active" data-loader="spinner">Spinner</button>
+        <button class="tab" data-loader="pulse">Pulse ring</button>
+        <button class="tab" data-loader="bouncing">Bouncing dots</button>
+        <button class="tab" data-loader="sliding">Sliding bar</button>
+        <button class="tab" data-loader="skeleton">Skeleton</button>
+        <button class="tab" data-loader="dual">Dual ring</button>
+        <button class="tab" data-loader="ripple">Ripple</button>
+        <button class="tab" data-loader="typing">Typing</button>
+        <button class="tab" data-loader="orbit">Orbit</button>
+        <button class="tab" data-loader="audio">Audio bars</button>
+        <button class="tab" data-loader="flip">Flip square</button>
+        <button class="tab" data-loader="chase">Chase dots</button>
+      </nav>
+
+      <div class="loader-heading">
+        <h2 id="loaderTitle">Spinner</h2>
+        <p id="loaderDescription">Classic, works everywhere</p>
+      </div>
+
+      <div class="preview" id="preview" aria-label="Loader animation preview">
+        <div class="spinner"></div>
+      </div>
+
+      <section class="code-panel">
+        <button class="copy-button" id="copyButton" type="button">
+          <span aria-hidden="true">▢</span> Copy
+        </button>
+        <pre><code id="codeOutput"></code></pre>
+        <div class="copy-status" id="copyStatus" role="status" aria-live="polite"></div>
+      </section>
+    </section>
+    <footer>PURE CSS · 12 LOADER PATTERNS · RESPONSIVE DEMO</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
